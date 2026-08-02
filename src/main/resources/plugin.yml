@@ -1,0 +1,18 @@
+name: LightWelcome
+version: ${project.version}
+main: io.github.lightwelcome.LightWelcome
+api-version: '1.21'
+author: kroz
+description: Plugin de boas-vindas para servidores Paper.
+
+commands:
+  lightwelcome:
+    description: Comando principal do LightWelcome.
+    usage: "/lightwelcome reload"
+    aliases:
+      - lw
+
+permissions:
+  lightwelcome.admin:
+    description: Permite acessar o comando administrativo do plugin.
+    default: op

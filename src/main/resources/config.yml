@@ -1,0 +1,9 @@
+enabled: true
+
+prefix: "&6LightBux &8»"
+
+messages:
+  first-join: "&aBem-vindo ao servidor, &f<player>&a!"
+  welcome-back: "&aBem-vindo de volta, &f<player>&a!"
+  no-permission: "&cVocê não tem permissão para usar este comando."
+  reload: "&aConfiguração recarregada com sucesso!"

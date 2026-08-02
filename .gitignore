@@ -1,0 +1,4 @@
+target/
+.opencode-tasks/
+*.class
+hs_err_pid*.log
