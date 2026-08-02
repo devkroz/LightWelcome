@@ -1,7 +1,7 @@
 name: LightWelcome
 version: ${project.version}
 main: io.github.lightwelcome.LightWelcome
-api-version: '1.21'
+api-version: '1.21.8'
 author: kroz
 description: Plugin de boas-vindas para servidores Paper.
 
